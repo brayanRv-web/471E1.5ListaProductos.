@@ -1,0 +1,44 @@
+REPORTE DE PROYECTO: LISTA DE PRODUCTOS (ANDROID STUDIO)
+
+1. Portada
+(Rellenar con tus datos personales, nombre de la materia, nombre del profesor y fecha)
+
+2. Evidencias de ejecución
+(Debes tomar capturas de pantalla y pegarlas en tu documento final siguiendo estas descripciones)
+
+* Imagen 1: Catálogo Principal. Muestra la pantalla con las pestañas de categorías (Frutas, Verduras, Limpieza), el campo para añadir productos y la lista con Checkbox para seleccionar.
+* Imagen 2: Añadir/Eliminar. Captura donde se vea un producto nuevo recién añadido o el proceso de borrar uno con el icono de la papelera.
+* Imagen 3: Lista de Compra (Filtrado). Pantalla que aparece tras pulsar el botón "Filtrar", mostrando únicamente los productos seleccionados en el catálogo.
+* Imagen 4: Productos Tachados. Captura de la lista de compra donde se vea algún producto marcado con la línea de tachado (comprado).
+
+3. Apoyo de IA
+* IA utilizada: Asistente Inteligente de Android Studio (basado en modelos Gemini/Google).
+* Datos de la IA: Herramienta integrada en el IDE para generación de código, depuración y optimización de UI.
+* Referencia: https://developer.android.com/studio/preview/studio-bot
+
+4. Proceso realizado para su desarrollo
+El desarrollo se realizó de forma iterativa siguiendo estos pasos generales:
+1. Corrección de Errores Iniciales: Se resolvieron conflictos de importaciones y se configuró correctamente el AndroidManifest.xml.
+2. Definición del Modelo de Datos: Se crearon clases de datos (Producto y Categoria) usando mutableStateListOf para reactividad.
+3. Interfaz de Usuario (UI): Se implementó un diseño basado en Jetpack Compose con un sistema de pestañas (TabRow).
+4. Lógica de Filtrado: Se programó la navegación interna para alternar entre el "Modo Catálogo" y el "Modo Compra".
+5. Personalización Estética: Se aplicó un tema oscuro con textos en color blanco.
+
+TABLA DE PASOS Y RESULTADOS:
+
+Pasos realizados | Resultados
+-----------------|-----------
+1. Configuración de Modelos | Estructura de datos funcional y reactiva.
+2. Implementación de Pestañas | Organización clara por categorías (Frutas, Verduras, Limpieza).
+3. Creación de Modo Compra | Lista filtrada que muestra solo los elementos seleccionados.
+4. Aplicación de Estilo Dark | Interfaz con fondo #212121 y textos blancos para legibilidad.
+5. Carga de Datos Default | Aplicación lista para usar con productos precargados.
+
+5. Conclusión (Temas nuevos aprendidos)
+* Manejo de Estados en Compose (remember, mutableStateListOf).
+* Arquitectura Inmutable (uso de .copy() en data classes).
+* Navegación Lógica basada en estados (enum ViewMode).
+* Personalización de componentes Material 3 (Scaffold, TopAppBar).
+
+6. Acceso al proyecto en GitHub
+* Link del repositorio: (Pega aquí tu enlace de GitHub)
